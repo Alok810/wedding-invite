@@ -867,9 +867,6 @@ export default function App() {
               </div>
             </div>
             <br/><br/>
-            <a href="https://www.instagram.com/invitevibes_/" target="_blank" rel="noreferrer" className="insta-handle">
-               @invitevibes_
-            </a>
           </section>
         </div>
       )}
